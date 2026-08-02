@@ -402,7 +402,7 @@ vim.lsp.enable("pyright")
 vim.lsp.enable("roslyn_ls")
 vim.lsp.enable("rust_analyzer")
 vim.lsp.enable("sqls")
-vim.lsp.enable("ts_ls")
+vim.lsp.enable("tsgo")
 
 -- SMEAR CURSOR ###################################################################################
 require('smear_cursor').setup({
@@ -565,7 +565,7 @@ vim.g.omni_sql_default_compl_type = 'syntax'
 
 -- COLORSCHEME ####################################################################################
 require("gruvbox").setup({
-    terminal_colors = true,
+    terminal_colors = false,
     undercurl = true,
     underline = true,
     bold = true,
@@ -581,7 +581,7 @@ require("gruvbox").setup({
     invert_signs = false,
     invert_tabline = false,
     inverse = true,
-    contrast = "true",
+    contrast = "hard",
     palette_overrides = {},
     overrides = {},
     dim_inactive = true,
@@ -748,3 +748,4 @@ vim.keymap.set("n", "<leader>fX", function() require("fzf-lua").diagnostics_work
 vim.keymap.set('n', '<leader>f', function() vim.lsp.buf.format({ async = true }) end, { desc = "Format current buffer" })
 
 vim.keymap.set('i', '<c-space>', function() vim.lsp.completion.get() end, { desc = "Trigger LSP Completion" })
+
